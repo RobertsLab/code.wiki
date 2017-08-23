@@ -18,7 +18,7 @@
  - Items in all caps (e.g. NAME) can be replaced with text of your choosing and does not need to be uppercase.
  - ~8GB in size
  
- 1. Download and install [Docker](https://www.docker.com/) for your operating system.
+ 1. Download and install [Docker](https://www.docker.com/) for your operating system ([Docker Toolbox](https://www.docker.com/products/docker-toolbox) if using Windows/Mac!!).
  2. Download the Roberts Lab bioinformatics Dockerfile: [Dockerfile.bio](https://github.com/sr320/LabDocs/blob/master/code/dockerfiles/Dockerfile.bio). Ideally, clone this repo. Otherwise, the Dockerfile should be saved in its own, dedicated directory (i.e. no other files in directory).
  3. Open a terminal.
  4. Change to the directory where you saved the Dockerfile.
