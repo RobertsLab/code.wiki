@@ -23,9 +23,9 @@
  3. Open a terminal.
  4. Change to the directory where you saved the Dockerfile.
  5. Build the Docker image:
-   1. On Mac: 
-     1. ```eval "$(docker-machine env default)"```
-     2. ```docker build --tag="NAME/bioinformatics:v11" --file="Dockerfile.bio" .```
+     1. On Mac: 
+         1. ```eval "$(docker-machine env default)"```
+         2. ```docker build --tag="NAME/bioinformatics:v11" --file="Dockerfile.bio" .```
    2. Non-Mac:```docker build --tag="NAME/bioinformatics:v11" --file="Dockerfile.bio" .```
  
  Explanation:
