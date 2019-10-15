@@ -86,9 +86,9 @@
    ```docker-machine ip```
  
  5. Run Jupyter Notebook in your browser:
-   1. Enter URL (in a different window or tab than what you're using for R Studio):
-     1. Mac users (use the IP address from Step 4 above): e.g. ```192.168.99.100:8888```
-     2. Others: ```localhost:8888```
+     1. Enter URL (in a different window or tab than what you're using for R Studio):
+         1. Mac users (use the IP address from Step 4 above): e.g. ```192.168.99.100:8888```
+         2. Others: ```localhost:8888```
  
  Explanation:
  - ```-p 8888:8888``` Tells Docker to create container that binds your computer's port 8888 to container port 8888. Allows you to use Jupyter Notebook in your browser.
